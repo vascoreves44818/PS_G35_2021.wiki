@@ -1,9 +1,9 @@
-# DOCUMENTATION 
 The project was developed as a Node.js application, developed in modules then exported to [Electron](https://www.electronjs.org/).
 
-The visualization module is the main module of the application, where the [**Force Direct Layout file**]() is the file responsible of building the visualization and all the features involved.
+The visualization module is the main module of the application, where the [**Force Direct Layout file**](https://github.com/vascoreves44818/PS_G35_2021/blob/main/App-NodeJS/public/js/forceDirectLayout.js) is the file responsible of building the visualization and all the features involved.
 
-## Data type
+## [Data Type](#data-type)
+
 This module receives the information in JSON format with all the information, either from saved datasets or new datasets. The JSON object received must contain the ```links``` and ```nodes``` field.
 
 Each **node** object contains the following properties:
@@ -20,17 +20,17 @@ Each **link** object contains the following properties:
 
 ```Source``` and ```Target``` represent the keys of the nodes the link is connecting, and also the ```value``` property for each link.
 
-## Start Force Direct Layout
+## [Start Force Direct Layout](#start-Force-Direct-Layout)
 
-### setup() 
+### [setup()](#setup) 
  
 This method starts the visualization. It starts by reading the JSON data given and calling the following methods to start the layout.
 
-### init() 
+### [init()](#init) 
  
  This method initializes the svg and it's zoom and viewbox attributes, as well as the html ``` <g> ``` element to draw the tree.
  
-### start()
+### [start()](#start) 
 
 The start method draws all the html elements, links, nodes, labels, colors, etc.
 
@@ -47,121 +47,121 @@ For collapsing the nodes on *click* calling the functions:
 
 It also checks if the information given, is from a saved dataset, if so, sets the graphic filters to the saved info calling the method ```startDBfilters```.
 
-### startDBfilters()
+### [startDBfilters()](#startDBfilters)
 
 This method checks if the stored tree info has stored filters like, node and link labels, node colors, link stroke and graphic position.
 
-### startSimulation()
+### [startSimulation()](#startSimulation)
 
 This method uses the [D3.js force library](https://github.com/d3/d3-force) to start the simulation, it defines all the forces envolved in the graphic, the link force, charge force, center force and collide force.
 
-## Graphic Labels
+## [Graphic Labels](#Graphic-Labels)
 
-### showLabels(className)
+### [showLabels(className)](#showLabels)
 
 Sets visibility of elements with class className to 'visible' if node or link is not collapsed.
 
-### hideLabels(className)
+### [hideLabels(className)](#hideLabels)
 
 Sets visibility of all elements with class className to 'hidden'.
 
-### changeNodeLabelSize()
+### [changeNodeLabelSize()](#changeNodeLabelSize)
 
 Sets the node font size to the value from range value input.
 
 Saves the label size to the json data. 
 
-### changeLinkLabelSize()
+### [changeLinkLabelSize()](#changeLinkLabelSize)
 
 Sets the link font size to the value from range value input.
 
 Saves the label size to the json data. 
 
-### checker(checked)
+### [checker(checked)](#checker)
 
 If checked shows node labels, if not hides nodes labels.
 
-### checkerLinks(checked)
+### [checkerLinks(checked)](#checkerLinks)
 
 If checked shows link labels, if not hides link labels.
 
-## NODE AND LINK COLOR & SIZE
+## [NODE AND LINK COLOR & SIZE](#NODE-AND-LINK-COLOR-&-SIZE)
 
-### changeNodeSize()
+### [changeNodeSize()](#changeNodeSize)
 
 Checks for node scale factor or size key values from inputs, changes all node sizes.
 
-### changeLinkStroke()
+### [changeLinkStroke()](#changeLinkStroke)
 
 Changes link stroke to value from range value input.
 
-### changeLinkSize()
+### [changeLinkSize()](#changeLinkSize)
 
 Changes link size by creating new linkForce distance and set value to the simulation.
 
-### nodeSize(d)
+### [nodeSize(d)](#nodeSize)
 
 Given a node object, returns node size. Checks if log scale is checked.
 
-### linkSize(l)
+### [linkSize(l)](#linkSize)
 
 Given a link object, returns link size. Checks if log scale is checked.
 
-### color(node,value)
+### [color(node,value)](#color)
 
 If no value returns node color for collapsed nodes, for leaf nodes and normal nodes.
 If value is defined, value is a function returns color according to filter selected.
 
-### changeColorByProfile(e,k)
+### [changeColorByProfile(e,k)](#changeColorByProfile)
 
 Defines the 'value' function with the colors scale by profile key. Calls  ```color(node, value)``` with the value set.
 'e' is the event from the event listenner and 'k' is the profile color key.
 
-### changeColorByIsolate(e,k)
+### [changeColorByIsolate(e,k)](#changeColorByIsolate)
 
 Defines 'value' function with the colors scale by isolate key. Calls  ```color(node, value)``` function with the value set.
 'e' is the event from the event listenner and 'k' is the profile color key.
 
-## GRAPHIC FORCES
+## [GRAPHIC FORCES](#changeColorByIsolate)
 
-### changeChargeForce()
+### [changeChargeForce()](#changeChargeForce)
 
 Change simulation's charge force to value from range value input.
 Saves new value to json data object.
 
-### changeColideForce()
+### [changeColideForce()](#changeColideForce)
 
 Change simulation's collide force to value from range value input.
 Saves new value to json data object.
 
-### resetForces()
+### [resetForces()](#resetForces)
 
 Reset simulation's forces to default values.
 
-## GRAPHIC MOVEMENT
+## [GRAPHIC MOVEMENT](#GRAPHIC-MOVEMENT)
 
-### click(event, node)
+### [click(event, node)](#click)
 
 Called on '#click#' to collapse or expand the node clicked.
 ```event``` can be null. 
 
-### ticked()
+### [ticked()](#ticked)
 
 Called on '#tick#' to move the html elements, links, nodes and labels.
 
-## GRAPHIC BUTTONS
+## [GRAPHIC BUTTONS](#GRAPHIC-BUTTONS)
 
-### pauseSimulation()
+### [pauseSimulation()](#pauseSimulation)
 
 Pauses simulation and doesn't allow nodes to be dragged. 
 
-### searchGraphByNode()
+### [searchGraphByNode()](#searchGraphByNode)
 
 Gets value to search from input text. Scales the graph to zoom on the node with key equal to the value given.
 
-## Save state
+## [Save state](#save-state)
 
-### save()
+### [save()](#save)
 
 Saves JSON file with all info, directly to the user's machine.
 

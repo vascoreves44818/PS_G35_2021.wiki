@@ -1,6 +1,6 @@
 # How to run application:
 
-1. Download windows executable file [here](https://github.com/vascoreves44818/PS_G35_2021/wiki/Run_application).
+1. Download windows executable file [here](https://github.com/vascoreves44818/PS_G35_2021/releases/tag/1.0.0).
 
 2. Install executable file and follow instructions.
 

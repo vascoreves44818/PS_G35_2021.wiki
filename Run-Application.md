@@ -1,6 +1,4 @@
-# Run Application
-
-## How to run application:
+# How to run application:
 
 1. Download windows executable file [here](https://github.com/vascoreves44818/PS_G35_2021/wiki/run_application).
 
@@ -10,13 +8,13 @@ The application is now ready to use. More instructions on how to use application
 
 Instructions on how to generate new installation files for your machine can be found [here](https://github.com/vascoreves44818/PS_G35_2021/wiki/run_application#generate-new-installation-files).
 
-## Generate new installation files
+# Generate new installation files
 
 Clone the repository and run command **npm run build** in the [app](https://github.com/vascoreves44818/PS_G35_2021/tree/main/app) folder.
 
 The executable will be available in the build folder.
 
-## How to use application
+# How to use application
 
 When oppening the app, on the side menu we can see 3 different types of inputs.
 

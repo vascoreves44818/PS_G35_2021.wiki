@@ -10,7 +10,12 @@ Instructions on how to generate new installation files for your OS can be found 
 
 # Generate new installation files
 
-Clone the repository and run command **npm run build** in the [app](https://github.com/vascoreves44818/PS_G35_2021/tree/main/app) folder.
+1. Clone or download the repository to your machine.  
+
+In the [app](https://github.com/vascoreves44818/PS_G35_2021/tree/main/app) folder:
+
+2. Run command **npm install** to install all dependencies.
+3. Run command **npm run build**
 
 The executable will be available in the build folder.
 

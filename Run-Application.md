@@ -6,7 +6,7 @@
 
 The application is now ready to use. More instructions on how to use application [here](#How-to-use-application).
 
-Instructions on how to generate new installation files for your machine can be found [here](#Generate-new-installation-files).
+Instructions on how to generate new installation files for your OS can be found [here](#Generate-new-installation-files).
 
 # Generate new installation files
 
